@@ -1,0 +1,3 @@
+In Python you can create a list
+In Python you can store classes in modules
+In Python you can analyze files

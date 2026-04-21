@@ -1,0 +1,10 @@
+my_list = places = ['Cancun', 'Paris', 'Tokyo', 'Los Angeles', 'Lisbon']
+print(*my_list, sep=", ")
+my_list_sorted = sorted(my_list)
+print(sorted(my_list, reverse=True))
+print(my_list_sorted)
+my_list.sort()
+print(*my_list)
+my_list.sort(reverse=True)
+print(*my_list)
+print(len(my_list))

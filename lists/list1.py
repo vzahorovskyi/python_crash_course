@@ -1,0 +1,13 @@
+places = ['Cancun', 'Paris', 'Tokyo', 'Los Angeles', 'Lisbon']
+print(places)
+print("\nNow sorted")
+print(sorted(places, reverse=True))
+print(places)
+places.reverse()
+print(f"\nHere is reversed\n{places}")
+places.reverse()
+print(f"\nHere is original\n{places}")
+places.sort()
+print(f"\n{places}")
+places.sort(reverse=True)
+print(f"Reverse sorted\n{places}")
